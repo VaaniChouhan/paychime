@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">PayChime</string>
+    <string name="nav_dashboard">Live</string>
+    <string name="nav_filters">Filters</string>
+    <string name="nav_voice">Voice</string>
+    <string name="service_listener_label">PayChime Voice Alert Reader</string>
+    <string name="status_active">Voice Alerts Active</string>
+    <string name="status_paused">Voice Alerts Paused</string>
+    <string name="status_permission_needed">Notification Access Required</string>
+    <string name="permission_rationale">Allow PayChime to read incoming notifications from your selected UPI and messaging apps. Everything runs locally and offline on your device.</string>
+    <string name="grant_access">Enable Notification Access</string>
+    <string name="quick_test_title">Quick Voice Test</string>
+    <string name="quick_test_subtitle">Tap a preset or type your own to preview speed and clarity instantly</string>
+    <string name="recent_alerts_title">Recent Alerts</string>
+    <string name="empty_alerts_title">No voice alerts yet</string>
+    <string name="empty_alerts_subtitle">Use Quick Voice Test above or wait for an incoming UPI payment alert.</string>
+    <string name="cd_replay_alert">Replay voice alert</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_add_app">Add app</string>
+    <string name="cd_add_contact">Add contact</string>
+    <string name="cd_remove_item">Remove item</string>
+    <string name="cd_status_icon">Voice reader status</string>
+</resources>

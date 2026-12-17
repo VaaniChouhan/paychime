@@ -1,0 +1,6 @@
+{
+  "name": "PayChime",
+  "description": "Fast offline voice notification reader for UPI payment alerts and selected app messages with customizable speech speed and filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
